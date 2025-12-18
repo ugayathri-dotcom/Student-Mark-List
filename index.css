@@ -1,0 +1,42 @@
+body{
+  height: 100vh;
+  font-family: 'Times New Roman', Times, serif;
+  font-variant: small-caps;
+  justify-content: center;
+  align-items: center;
+     background: linear-gradient(pink,rgb(189, 227, 243));
+
+ 
+}
+.container
+{
+  display: grid;
+  border-radius: 6px;
+  border: 2px solid black;
+  padding: 10px;
+  gap:5px;
+   background: linear-gradient(pink,rgb(205, 232, 243));
+}
+button{
+  margin-top: 10px;
+  gap: 10px;
+  padding: 5px;
+  border-radius: 6px;
+  background: linear-gradient(gray,rgb(205, 232, 243));
+}
+#result
+{
+  background: linear-gradient(pink,rgb(205, 232, 243));
+}
+section{
+  justify-content: center;
+  align-items: center;
+  
+}
+h1,h2{
+  text-align: center;
+}
+marquee
+{ margin-top: 10px;
+  color: rgb(27, 44, 44);
+}
